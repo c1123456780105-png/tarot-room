@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心晴塔羅屋 - 個人占卜費用隨喜</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+
+        :root {
+            --primary-green: #BABF94;
+            --light-beige: #F3E4C9;
+            --soft-brown: #BFA28C;
+            --deep-brown: #A98B76;
+            --white-ivory: #FCFAF7;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--white-ivory);
+            color: #433d3a;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--light-beige) 0%, var(--primary-green) 100%);
+        }
+
+        .card-bg {
+            background-color: rgba(252, 250, 247, 0.9);
+            border: 1px solid var(--light-beige);
+        }
+
+        .star-pattern {
+            background-color: #3d4035;
+            background-image: radial-gradient(var(--light-beige), rgba(243, 228, 201, 0.2) 2px, transparent 40px);
+            background-size: 400px 400px;
+        }
+
+        .sun-rays { stroke: var(--deep-brown); stroke-width: 2.5; stroke-linecap: round; }
+        .phone-body { fill: #FFFFFF; stroke: var(--deep-brown); stroke-width: 1.5; rx: 4; }
+
+        .nav-link:hover {
+            color: var(--deep-brown);
+        }
+
+        .btn-primary {
+            background-color: var(--soft-brown);
+            color: white;
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--deep-brown);
+            transform: translateY(-2px);
+        }
+
+        .float-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .section-title {
+            color: var(--deep-brown);
+            border-bottom: 3px solid var(--primary-green);
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+
+        .rule-card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            border: 1px solid var(--light-beige);
+            transition: all 0.3s;
+        }
+        
+        .rule-card:hover {
+            border-color: var(--primary-green);
+            box-shadow: 0 10px 20px rgba(186, 191, 148, 0.1);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- 導覽列 -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-sm border-b border-beige-100">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-[#BABF94] rounded-full flex items-center justify-center text-white text-xl shadow-sm">
+                    <i class="fas fa-sun"></i>
+                </div>
+                <span class="font-bold text-xl tracking-wider text-[#A98B76]">心晴塔羅屋</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-[#A98B76]">
+                <a href="#about" class="nav-link transition">關於塔羅</a>
+                <a href="#rules" class="nav-link transition">屋內規定</a>
+                <a href="#booking" class="btn-primary px-6 py-2 rounded-full shadow-sm">申請占卜</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺區 -->
+    <section class="pt-32 pb-24 px-4 hero-gradient relative overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="mb-10 flex justify-center float-animation">
+                <div class="relative w-64 h-64 md:w-80 md:h-80">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <g class="sun-rays">
+                            <path d="M100 15 L100 35 M100 165 L100 185 M15 100 L35 100 M165 100 L185 100" />
+                            <path d="M40 40 L55 55 M145 145 L160 160 M40 160 L55 145 M145 40 L160 55" />
+                        </g>
+                        <circle cx="100" cy="100" r="55" fill="#F3E4C9" stroke="#A98B76" stroke-width="2" />
+                        <path d="M85 85 Q90 82 95 85" fill="none" stroke="#A98B76" stroke-width="2" />
+                        <circle cx="92" cy="95" r="2.5" fill="#A98B76" />
+                        <path d="M105 85 Q110 82 115 85" fill="none" stroke="#A98B76" stroke-width="2" />
+                        <circle cx="112" cy="95" r="2.5" fill="#A98B76" />
+                        <circle cx="80" cy="105" r="5" fill="#BABF94" opacity="0.4" />
+                        <circle cx="120" cy="105" r="5" fill="#BABF94" opacity="0.4" />
+                        <path d="M95 110 Q100 115 105 110" fill="none" stroke="#A98B76" stroke-width="2" />
+                        <rect x="85" y="118" width="30" height="48" class="phone-body" transform="rotate(-5 100 142)" />
+                        <text x="100" y="158" font-size="6" font-weight="bold" text-anchor="middle" fill="#A98B76" transform="rotate(-5 100 142)">SAIOT</text>
+                        <path d="M100 128 Q100 125 104 125 Q107 125 107 128 Q107 132 100 137 Q93 132 93 128 Q93 125 96 125 Q100 125 100 128" fill="#BFA28C" transform="rotate(-5 100 142)" />
+                        <path d="M65 125 Q75 140 85 140" fill="none" stroke="#A98B76" stroke-width="3" stroke-linecap="round" />
+                        <path d="M135 125 Q125 140 115 140" fill="none" stroke="#A98B76" stroke-width="3" stroke-linecap="round" />
+                    </svg>
+                </div>
+            </div>
+            <h1 class="text-3xl md:text-5xl font-bold mb-6 text-[#A98B76]">主題分享</h1>
+            <p class="text-xl md:text-2xl font-medium text-[#A98B76] bg-[#FCFAF7]/60 inline-block px-8 py-3 rounded-full mb-8 shadow-sm">
+                你們相信，每個人都有預知能力嗎？
+            </p>
+            <p class="text-lg text-[#433d3a] max-w-2xl mx-auto leading-relaxed font-light">
+                塔羅牌更像一面鏡子，抽出的不僅是牌面，更是你的<strong>潛意識</strong>。<br>
+                在混亂中找到一點指引，讓心靈放晴。
+            </p>
+        </div>
+    </section>
+
+    <!-- 塔羅理念區 -->
+    <section id="about" class="py-24 px-4 bg-white">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1">
+                <div class="card-bg p-10 rounded-[2.5rem] shadow-lg border-2 border-[#F3E4C9] relative">
+                    <div class="absolute -top-6 -left-6 text-5xl">🌿</div>
+                    <div class="space-y-6">
+                        <p class="text-2xl text-[#A98B76] font-bold leading-snug text-center">
+                            「而我是試著把這些牌翻譯成文字，讓你們可以了解牌想說什麼喔！」
+                        </p>
+                        <div class="h-px bg-[#F3E4C9] w-1/2 mx-auto"></div>
+                        <p class="text-[#BFA28C] text-center italic">
+                            當抽到未來可能發生的狀況，那可能是你們潛意識早就感知到的方向。
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 space-y-8">
+                <h2 class="text-4xl font-bold section-title">塔羅牌是什麼？</h2>
+                <div class="space-y-5 text-gray-700 text-lg">
+                    <p class="flex items-start gap-3">
+                        <span class="text-[#BABF94] text-2xl font-serif">“</span>
+                        <span>對我來說塔羅牌不是怪力亂神！！就是抽出每個人的潛意識及潛意識所預知的東西。</span>
+                    </p>
+                    <div class="bg-[#F3E4C9]/30 p-8 rounded-3xl border border-[#F3E4C9]">
+                        <p class="text-[#A98B76] font-medium leading-relaxed">
+                            我是試著翻譯你潛意識的人。把那些抽象的圖案，轉化成你能聽懂的溫暖指引。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 屋內小規定區 -->
+    <section id="rules" class="py-24 px-4 bg-[#F3E4C9]/20">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="text-4xl font-bold section-title">🏠 屋內小規定</h2>
+                <p class="text-[#A98B76]">在開啟對話前，請先閱讀這些溫馨的小叮嚀</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rule-card">
+                    <i class="fas fa-user-shield text-[#BABF94] text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">1. 專注自己</h3>
+                    <p class="text-sm text-gray-600">只抽與自己相關的事。不想窺探別人內在，不要問我別人在想什麼喔！</p>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-hourglass-half text-[#BFA28C] text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">2. 時間跨度</h3>
+                    <p class="text-sm text-gray-600">只抽三個月內，最多最多六個月的發展。專注當下，微調未來。</p>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-comments text-[#A98B76] text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">3. 開放提問</h3>
+                    <p class="text-sm text-gray-600">不問是非題（是不是、好不好），請提出開放式的問答題，讓我們有更多探索空間。</p>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-ban text-red-300 text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">4. 禁忌話題</h3>
+                    <p class="text-sm text-gray-600">不抽與疾病、生死有關的問題，守護能量平衡。</p>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-coins text-yellow-600 text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">5. 財富限制</h3>
+                    <p class="text-sm text-gray-600">不討論賭博、買彩卷相關的話題喔！</p>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-random text-[#BABF94] text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">6. 關於選擇</h3>
+                    <p class="text-sm text-gray-600">面對 A / B 選擇，牌面會呈現各自可能的發展，但選擇權始終在你手中。</p>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-info-circle text-[#BFA28C] text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">7. 內容參考</h3>
+                    <p class="text-sm text-gray-600">所有占卜內容僅供參考，請保持平常心看待。</p>
+                </div>
+                <div class="rule-card border-[#BABF94] border-2 bg-[#BABF94]/5">
+                    <i class="fas fa-heart text-[#D68D8D] text-2xl mb-4"></i>
+                    <h3 class="font-bold text-[#A98B76] mb-2">8. 彩虹卡加持 🌈</h3>
+                    <p class="text-sm text-gray-600">解完牌後若想要一點正能量，想加抽彩虹卡，請直接跟我說即可💓</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 預約表單區 -->
+    <section id="booking" class="py-24 px-4 bg-white">
+        <div class="max-w-3xl mx-auto bg-white rounded-[3rem] shadow-[0_30px_60px_rgba(169,139,118,0.15)] border border-[#F3E4C9] overflow-hidden">
+            <div class="bg-[#BFA28C] text-white p-12 text-center">
+                <h2 class="text-4xl font-bold mb-3">開啟靈魂對話</h2>
+                <p class="text-[#F3E4C9] text-lg font-medium">個人占卜 / 費用隨喜</p>
+                <div class="mt-4 inline-block bg-white/10 px-4 py-1 rounded-full text-sm backdrop-blur-sm">
+                    <i class="fas fa-clock mr-2"></i>申請後七天內將會回覆您的占卜答案
+                </div>
+            </div>
+            
+            <form id="bookingForm" class="p-12 space-y-8">
+                <div class="p-4 bg-[#FCFAF7] rounded-xl border-l-4 border-[#BABF94] text-sm text-[#A98B76]">
+                    確認送出前，請確保您的問題符合上方「屋內小規定」喔！
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-[#A98B76] uppercase tracking-widest ml-1">姓名 / 暱稱</label>
+                        <input type="text" required class="w-full px-6 py-4 rounded-2xl bg-[#F3E4C9]/20 border border-transparent focus:border-[#BABF94] focus:bg-white outline-none transition-all" placeholder="怎麼稱呼你呢？">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-[#A98B76] uppercase tracking-widest ml-1">聯絡方式 (LINE/IG)</label>
+                        <input type="text" required class="w-full px-6 py-4 rounded-2xl bg-[#F3E4C9]/20 border border-transparent focus:border-[#BABF94] focus:bg-white outline-none transition-all" placeholder="方便傳送占卜結果給您">
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-[#A98B76] uppercase tracking-widest ml-1">想問的問題方向</label>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <label class="cursor-pointer">
+                            <input type="radio" name="topic" value="love" class="hidden peer" checked>
+                            <div class="text-center p-3 rounded-xl border border-[#F3E4C9] bg-white peer-checked:bg-[#BABF94] peer-checked:text-white peer-checked:border-[#BABF94] transition-all">情感關係</div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="topic" value="work" class="hidden peer">
+                            <div class="text-center p-3 rounded-xl border border-[#F3E4C9] bg-white peer-checked:bg-[#BABF94] peer-checked:text-white peer-checked:border-[#BABF94] transition-all">工作事業</div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="topic" value="inner" class="hidden peer">
+                            <div class="text-center p-3 rounded-xl border border-[#F3E4C9] bg-white peer-checked:bg-[#BABF94] peer-checked:text-white peer-checked:border-[#BABF94] transition-all">自我探索</div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-[#A98B76] uppercase tracking-widest ml-1">您的現況與問題敘述</label>
+                    <textarea required class="w-full px-6 py-4 rounded-2xl bg-[#F3E4C9]/20 border border-transparent focus:border-[#BABF94] focus:bg-white outline-none transition-all h-40" placeholder="請詳細描述您的狀況以及開放式問題內容..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-[#A98B76] text-white py-5 rounded-2xl font-bold text-xl hover:bg-[#BFA28C] shadow-lg transform active:scale-[0.98] transition-all">
+                    送出申請 (七天內回覆)
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 底部資訊 -->
+    <footer class="py-20 px-4 bg-[#F3E4C9]/30 text-center">
+        <div class="max-w-xl mx-auto space-y-6">
+            <div class="flex justify-center gap-8 text-3xl text-[#A98B76]">
+                <a href="#" class="hover:text-[#BABF94] transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-[#BABF94] transition"><i class="fab fa-line"></i></a>
+            </div>
+            <p class="font-bold text-2xl text-[#A98B76]">心晴塔羅屋</p>
+            <p class="text-[#BFA28C] italic">希望能提供個別化塔羅解牌，給出一點小小的指引</p>
+            <div class="pt-8 text-xs text-[#BFA28C] border-t border-[#F3E4C9]">
+                &copy; 2025 心晴塔羅屋. 你的專屬潛意識翻譯者.
+            </div>
+        </div>
+    </footer>
+
+    <!-- 成功彈窗 -->
+    <div id="successModal" class="fixed inset-0 bg-[#3d4035]/60 backdrop-blur-sm hidden z-[100] flex items-center justify-center p-4">
+        <div class="bg-white rounded-[2.5rem] p-12 max-w-sm w-full text-center space-y-6 shadow-2xl border border-[#F3E4C9]">
+            <div class="w-24 h-24 bg-[#BABF94]/20 text-[#BABF94] rounded-full flex items-center justify-center text-5xl mx-auto shadow-inner">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+            <div class="space-y-2">
+                <h3 class="text-2xl font-bold text-[#A98B76]">申請已成功送出！</h3>
+                <p class="text-gray-600 font-medium">我已經收到您的問題，將於 <span class="text-[#A98B76] font-bold">七天內</span> 透過聯絡方式回覆您，請耐心等候喔！🍃</p>
+            </div>
+            <button onclick="closeModal()" class="w-full bg-[#BABF94] text-white py-4 rounded-2xl font-bold hover:bg-[#6a7150] transition shadow-lg">
+                好的，我知道了
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const bookingForm = document.getElementById('bookingForm');
+        const modal = document.getElementById('successModal');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            modal.classList.remove('hidden');
+        });
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            bookingForm.reset();
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
